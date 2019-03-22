@@ -127,5 +127,3 @@ Click the blue preview link icon to view a [live preview of the commit](https://
 ![preview link - first commit](images/howToLinc/first_commit.png)
 
 Looks good! Now that we're confident that the change is working, we can open a PR.
-
-# WORK IN PROGRESS
