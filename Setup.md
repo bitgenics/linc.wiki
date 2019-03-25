@@ -152,7 +152,7 @@ Here, Linc bot's comment provides direct links to the preview deployment we just
 Merge the branch and jump over your Linc site overview.
 ![preview link - first commit](images/linc/post_merge.png)
 
-Here, we can see `linc-setup-demo` has been successfully merged into `master`, our designated release branch of `master` and that we also now have an active release. This is because commits to our release branch are automatically released. We haven't set up any Linc release configuration just yet so right now our FAB is only being released to a Linc trial domain:
+Here, we can see `linc-setup-demo` has been successfully merged into `master` (our designated release branch). We now have an active release as well because commits to our release branch are automatically released. Our site doesn't have any release configuration just yet so right now our FAB is only being released to a Linc trial domain like the following:
 
 `<SITENAME>.linc-trial.sh`
 
