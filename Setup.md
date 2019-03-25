@@ -1,5 +1,3 @@
-# Setup
-
 ### 🚧 docs under construction 🚧
 
 This guide teaches you the basics of using Linc, including configuring a frontend repository to output FABs, creating a Linc Site, utilsing the Linc Pull Request flow, and generating preview deployments.
