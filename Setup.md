@@ -1,20 +1,25 @@
-# WORK IN PROGRESS
+# Linc Basics
 
-# Setup
+# 🚧 docs under construction 🚧
+
+This guide teaches you the basics of using Linc, including configuring a frontend repository to output FABs, creating a Linc Site, utilsing the Linc Pull Request flow, and generating preview deployments.
+
+_This guide assumes you already have a Linc account. If you do not have a Linc account, please visit the sign-up page in the Linc wiki._
+
+## Table of contents
 
 - [Prerequisites](#prerequisites)
 - [Configuring a repository](#configuring-your-repository)
 - [Creating a site](#creating-a-site)
 - [Mak a commit](#make-a-commit)
 - [Linc Pull Request flow](#linc-pull-request-flow)
+- [Merge commit into release branch](#merge-commit-into-release-branch)
 
 ## Prerequisites
 
 To start using Linc, please ensure you have:
 
-- A Github account
-- Owner permissions for a project hosted on Github
-- A Linc account
+- Owner permissions for a repository hosted on Github
 
 ## Configuring a repository
 
@@ -87,10 +92,13 @@ _Note: this process will add one file `fab.zip` and one directory `.fab` into yo
 Now that your repository is correctly configured, jump over to the [_Create a Site_](https://app.linc.sh/new/site) page on Linc. Here you can create a new frontend project, or _Site_ from your repository.
 
 Select your repository from the list of available repositories:
+
 ![create new Linc site - part 1](images/linc/new_site_1.png)
+
 If you can't find your repository, you may need to [update your Linc Installation](https://github.com/apps/linc/installations/new) to include the missing repository.
 
 Once you select a repository, you will be redirected to a partially pre-filled form:
+
 ![create new Linc site - part 2](images/linc/new_site_2.png)
 Here, you can specify your repository's `release branch` as well as the file path to the repository's `package.json`.
 By default, Linc assumes the repository's `release branch` is `master` and that the `package.json` is located at the root of your project, or `/`. Feel free to override these values to whatever you like.
@@ -98,6 +106,7 @@ By default, Linc assumes the repository's `release branch` is `master` and that 
 Once you're done, go ahead and give your site a name. A site name can be the same as your repository's or it can be completely different, it's up to you.
 
 Go ahead and click `save`. You will be redirected to the site overview page for your newly created site.
+
 ![site overview](images/linc/site_overview_0.png)
 
 ## Make a commit
@@ -119,11 +128,38 @@ Edit the background color of `App-header` in `src/App.css` to `DarkMagenta`:
 Commit this change to the `linc-setup-demo` branch with the message '_Change header color to dark magenta_', then push the branch up to your remote repository.
 
 The site overview should now live update with a new commit:
+
 ![site overview - first commit](images/linc/site_overview_first_commit.png)
 
 After a few minutes, Linc has generated a FAB from the new commit and deployed it to a preview link:
+
 ![site overview - first commit success](images/linc/site_overview_first_commit_success.png)
-Click the blue preview link icon to view a [live preview of the commit](https://how-to-linc-d72510797-production.linc-preview.sh/):
+
+Click the blue preview link icon to view a live preview of the commit, or click [here](https://how-to-linc-d72510797-production.linc-preview.sh/) here:
+
 ![preview link - first commit](images/howToLinc/first_commit.png)
 
-Looks good! Now that we're confident that the change is working, we can open a PR.
+Looks good! Now that we're confident with the change, let's open a pull request in Github to merge the `linc-setup-demo` branch.
+
+## Merge commit into release branch
+
+Once the pull request is open, Linc bot will automatically post a comment to the pull request page:
+
+![preview link - first commit](images/howToLinc/pull_request_linc_integration.png)
+
+Here, Linc bot's comment provides direct links to the preview deployment we just viewed, making it easy for reviewers to preview the changes for themselves.
+
+Merge the branch and jump over your Linc site overview.
+![preview link - first commit](images/linc/post_merge.png)
+
+Here, we can see `linc-setup-demo` has been successfully merged into `master`, our designated release branch of `master` and that we also now have an active release. This is because commits to our release branch are automatically released. We haven't set up any Linc release configuration just yet so right now our FAB is only being released to a Linc trial domain:
+
+`<SITENAME>.linc-trial.sh`
+
+You may have noticed the new commit to `master` did not need to be built or tested. This is because `linc-setup-demo` was up to date with `master`, which means a FAB generated from the merge commit on `master` would be identical to the FAB already generated from the last commit on `linc-setup-demo`. In light of this, Linc simply reuses the previously generated FAB from `linc-setup-demo`.
+
+This section covered the basics of configuring a frontend repository to output FABs, creating a Linc Site from a configured repository, and the basic flow around generating and previewing FABs with Linc.
+
+In the next section we'll cover setting up and using [Environments](Environments).
+
+
