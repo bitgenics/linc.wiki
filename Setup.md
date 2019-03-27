@@ -1,6 +1,6 @@
 ### 🚧 docs under construction 🚧
 
-This guide teaches you the basics of using Linc, including configuring a frontend repository to output FABs, creating a Linc Site, utilsing the Linc Pull Request flow, and generating preview deployments.
+This guide teaches you the basics of using Linc, including configuring a frontend repository to output FABs, creating a Linc Site, utilising the Linc Pull Request flow, and generating preview deployments.
 
 _This guide assumes you already have a Linc account. If you do not have a Linc account, please visit the sign-up page in the Linc wiki._
 
@@ -9,7 +9,7 @@ _This guide assumes you already have a Linc account. If you do not have a Linc a
 - [Prerequisites](#prerequisites)
 - [Configuring a repository](#configuring-your-repository)
 - [Creating a site](#creating-a-site)
-- [Mak a commit](#make-a-commit)
+- [Make a commit](#make-a-commit)
 - [Linc Pull Request flow](#linc-pull-request-flow)
 - [Merge commit into release branch](#merge-commit-into-release-branch)
 
@@ -37,7 +37,7 @@ yarn add --dev @fab/static
 npm install --dev @fab/static
 ```
 
-Next, add a couple of scripts to your `package.json`
+Next, add a couple of scripts to your `package.json`:
 
 ```diff
   "scripts": {
@@ -87,7 +87,7 @@ _Note: this process will add one file `fab.zip` and one directory `.fab` into yo
 
 ## Creating a site
 
-Now that your repository is correctly configured, jump over to the [_Create a Site_](https://app.linc.sh/new/site) page on Linc. Here you can create a new frontend project, or _Site_ from your repository.
+Now that your repository is correctly configured, jump over to the [_Create a Site_](https://app.linc.sh/new/site) page on Linc. Here you can create a new frontend project or _Site_ from your repository.
 
 Select your repository from the list of available repositories:
 
@@ -99,11 +99,11 @@ Once you select a repository, you will be redirected to a partially pre-filled f
 
 ![create new Linc site - part 2](images/linc/new_site_2.png)
 Here, you can specify your repository's `release branch` as well as the file path to the repository's `package.json`.
-By default, Linc assumes the repository's `release branch` is `master` and that the `package.json` is located at the root of your project, or `/`. Feel free to override these values to whatever you like.
+By default, Linc assumes the repository's `release branch` is `master` and that the `package.json` is located at the root of your project or `/`. Feel free to override these values to whatever you like.
 
-Once you're done, go ahead and give your site a name. A site name can be the same as your repository's or it can be completely different, it's up to you.
+Once you're done, go ahead and give your site a name. A site name can be the same as your repository or it can be completely different, it's up to you.
 
-Go ahead and click `save`. You will be redirected to the site overview page for your newly created site.
+Go ahead and click `save`. You will be redirected to the site overview page for your newly created site:
 
 ![site overview](images/linc/site_overview_0.png)
 
@@ -133,7 +133,7 @@ After a few minutes, Linc has generated a FAB from the new commit and deployed i
 
 ![site overview - first commit success](images/linc/site_overview_first_commit_success.png)
 
-Click the blue preview link icon to view a live preview of the commit, or click [here](https://how-to-linc-d72510797-production.linc-preview.sh/) here:
+Click the blue preview link icon to view a live preview of the commit, or click [here](https://how-to-linc-d72510797-production.linc-preview.sh/):
 
 ![preview link - first commit](images/howToLinc/first_commit.png)
 
@@ -141,20 +141,20 @@ Looks good! Now that we're confident with the change, let's open a pull request 
 
 ## Merge commit into release branch
 
-Once the pull request is open, Linc bot will automatically post a comment to the pull request page:
+Once the pull request is open Linc bot will automatically post a comment to the pull request page:
 
 ![preview link - first commit](images/howToLinc/pull_request_linc_integration.png)
 
-Here, Linc bot's comment provides direct links to the preview deployment we just viewed, making it easy for reviewers to preview the changes for themselves.
+Here, Linc bot's comment includes direct links to the preview deployment we just viewed, making it easy for reviewers to preview the changes for themselves.
 
-Merge the branch and jump over your Linc site overview.
+Merge the branch and jump over your Linc site overview:
 ![preview link - first commit](images/linc/post_merge.png)
 
-Here, we can see `linc-setup-demo` has been successfully merged into `master` (our designated release branch). We now have an active release as well because commits to our release branch are automatically released. Our site doesn't have any release configuration just yet so right now our FAB is only being released to a Linc trial domain like the following:
+We can see `linc-setup-demo` has been successfully merged into `master` (our designated release branch), and now we now have an active release as well because commits to our release branch are automatically released. Our site doesn't have any release configuration yet so right now our FAB is only being released to a Linc trial domain like the following:
 
 `<SITENAME>.linc-trial.sh`
 
-You may have noticed the new commit to `master` did not need to be built or tested. This is because `linc-setup-demo` was up to date with `master`, which means a FAB generated from the merge commit on `master` would be identical to the FAB already generated from the last commit on `linc-setup-demo`. In light of this, Linc simply reuses the previously generated FAB from `linc-setup-demo`.
+You may have noticed the new commit to `master` appeared to build, test and deploy instantly. Linc only generates a new FAB for a given commit if the folder structure and file contents of your project is meaningfully different at the time of the commit. Since our `linc-setup-demo` branch was up to date with the `master` branch when we merged it, the new head commit on the `master` branch necessarily has the same folder structure and file contents as the head commit on `linc-setup-demo`. Because Linc has already generated a FAB from the head commit on `linc-setup-demo`, Linc can simply reuse this FAB for the new head commit on `master`.
 
 This section covered the basics of configuring a frontend repository to output FABs, creating a Linc Site from a configured repository, and the basic flow around generating and previewing FABs with Linc.
 
