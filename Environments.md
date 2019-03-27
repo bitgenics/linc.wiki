@@ -120,9 +120,9 @@ This will take us to the commit overview page. Once the commit has been successf
 
 Here we have two different preview links of the same FAB: `production`, where only the FAB production settings (if any) are injected into the FAB, and `staging`, where the `STAGING` environment variables are injected into the FAB along side production settings.
 
-If we view the **[production](https://how-to-linc-a9b8e2943-production.linc-preview.sh/)** preview link, we can see that the app background is still `DarkMagenta`: 
+If we view the **[production](https://how-to-linc-a9b8e2943-production.linc-preview.sh/)** preview link, we can see that the app background is still `DarkMagenta`.
 
-If we view the **[staging](https://how-to-linc-a9b8e2943-staging.linc-preview.sh/)** preview link, we can see that the app background color has changed to `tomato`:
+If we view the **[staging](https://how-to-linc-a9b8e2943-staging.linc-preview.sh/)** preview link, we can see that the app background color has changed to `tomato`.
 
 Hooray! It looks like our new FAB is using our `STAGING` environment variables. So long as our app keeps using the `BG_COLOR` variable from the `STAGING` environment, we can freely change the value of `BG_COLOR` on the environments page to whatever we like and our FAB will simply use whatever value it receives. 
 
