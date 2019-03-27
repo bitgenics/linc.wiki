@@ -144,9 +144,9 @@ It's time to merge the `linc-environments-demo` branch. Let's open a pull reques
 
 ![image of Linc bot comment on Github PR with multiple environment links](images/github/pr_flow_multiple_environments.png)
 
-Linc bot's comment contains links to three seperate deployments of the FAB generated from the head commit of the `linc-environments-demo` branch. One deployment each for our `DEVELOP` and `STAGING` Linc environments and one production deployment.
+Linc bot's comment contains links to three separate deployments of the FAB generated from the head commit of the `linc-environments-demo` branch. One deployment each for our `DEVELOP` and `STAGING` Linc environments and one production deployment.
 
-By default, Linc bot will include a deployment in it's pull request comment for every Linc environment you've created on a site. You can prevent automatic generation of deployments by Linc bot under the unchecking **Auto deployments** on an environment:
+By default, Linc bot will include a deployment in it's pull request comment for every Linc environment you've created on a site. You can prevent automatic generation of deployments from Linc environments by unchecking **Auto deployments** on an environment:
 
 ![image of auto deployments toggle on Linc environment](images/linc/no_auto_deployments.png)
 
