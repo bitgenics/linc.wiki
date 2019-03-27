@@ -25,7 +25,7 @@ Creating Environments is handled in the environments page on a Linc site:
 
 Here you can define an arbitrary number of environments and associated environment variables.
 
-Our example site `how-to-linc` doesn't have any environments just yet, so let's go ahead and create one. We'll create a new environment by clicking the `Add new environment` button and naming, and name our new environment `STAGING`:
+Our example site `how-to-linc` doesn't have any environments just yet, so let's go ahead and create one. We'll create a new environment by clicking the `Add new environment` button and naming our new environment `STAGING`:
 
 ![image of environments page on Linc](images/linc/environments_2.png)
 
@@ -35,7 +35,7 @@ Let's set some variables on our environment. Click the `Add settings button`. En
 
 ## Using Environments
 
-With our `STAGING` environment set up, let's modify our `how-to-linc` project to generate FABs that can use this environment. We're going to try and use the value of `BG_COLOR` from our `STAGING` environment to override the default background color of our app. Navigate to `src/App.js` and add the following lines.
+With our `STAGING` environment set up, let's modify our `how-to-linc` project to generate FABs that can use this environment. We're going to try and use the value of `BG_COLOR` from our `STAGING` environment to override the default background color of our app. 
 
 Let's begin by creating a new file called `config.js` in the `src` directory with the following contents:
 
