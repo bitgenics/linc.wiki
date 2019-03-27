@@ -130,11 +130,11 @@ But what if we _really_ like `tomato` and we want the `STAGING` environment to a
 
 Let's go ahead and create a new environment called `DEVELOP`. We'll give the environment a `BG_COLOR` variable with the value of `SpringGreen`:
 
-![image of commit preview links](images/linc/environments_5.png)
+![image of develop environment](images/linc/environments_5.png)
 
 If we go back to the commit overview for our last commit on the `linc-environments-demo` branch, we should see that a new preview link is available to us:
 
-![image of commit preview links](images/linc/preview_links_2.png)
+![image of preview links with develop environment](images/linc/preview_links_2.png)
 
 If we view the **[develop](https://how-to-linc-a9b8e2943-develop.linc-preview.sh/)** preview link, we can see that the app background has now changed to `SpringGreen`.
 
@@ -142,13 +142,13 @@ If we view the **[develop](https://how-to-linc-a9b8e2943-develop.linc-preview.sh
 
 It's time to merge the `linc-environments-demo` branch. Let's open a pull request. Linc bot will automatically comment on the open pull request:
 
-![image of Linc bot comment on Github PR with multiple environment links](/images/github/pr_flow_multiple_environments.png)
+![image of Linc bot comment on Github PR with multiple environment links](images/github/pr_flow_multiple_environments.png)
 
 Linc bot's comment contains links to three seperate deployments of the FAB generated from the head commit of the `linc-environments-demo` branch. One deployment each for our `DEVELOP` and `STAGING` Linc environments and one production deployment.
 
 By default, Linc bot will include a deployment in it's pull request comment for every Linc environment you've created on a site. You can prevent automatic generation of deployments by Linc bot under the unchecking **Auto deployments** on an environment:
 
-![image of auto deployments toggle on Linc environment](/images/linc/no_auto_deployments.png)
+![image of auto deployments toggle on Linc environment](images/linc/no_auto_deployments.png)
 
 The next time you make a commit, Linc bot will not include a deployment for the unchecked environment.
 
