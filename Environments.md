@@ -5,7 +5,7 @@
 - [What is an environment?](#what-is-an-environment)
 - [Creating Environments](#creating-environments)
 - [Using Environments](#using-environments)
-- [Environments and Auto Deployments](#environments_and_auto_deployments)
+- [Environments and Auto Deployments](#environments-and-auto-deployments)
 
 ## What is an Environment?
 
