@@ -1,12 +1,8 @@
-# WORK IN PROGRESS
-
-# Core concepts for beginners
+Welcome to the Linc wiki! This page contains a list of terminology used throughout Linc.
 
 - [Frontend Application](#frontend-application)
 - [FABs](#fabs)
 - [Continuous Integration](#continuos-integration)
-
-Welcome to the Linc wiki! This page contains a list of terminology used throughout Linc.
 
 ## Frontend Application
 
