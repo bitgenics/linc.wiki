@@ -2,7 +2,7 @@ Welcome to the Linc wiki! This page contains a list of terminology used througho
 
 - [Frontend Application](#frontend-application)
 - [FABs](#fabs)
-- [Continuous Integration](#continuos-integration)
+- [Commit lifecycle](#commit-lifecycle)
 
 ## Frontend Application
 
@@ -26,16 +26,16 @@ Every commit is tagged with a unique SHA-1 hash called a commit SHA. The SHA is 
 
 Along side this, every commit is tagged with a tree ID which is also a SHA-1 hash. The tree ID is a fingerprint of just the folder structure and file contents of a git repository at a point in time, _excluding_ Git metadata. Because it is possible to make a commit without changing the folder structure and file contents of a repository, the tree ID can be used as a more reliable indicator of changes to the _code_ in within a repository than the commit SHA alone.
 
-When it comes to generating FABS, FABS are merelycompile targets of your code, and if your code changes in a meaningful way, then Linc needs to generate a new FAB. It's for this reason that Linc will only attempt to generate a FAB from a commit _if_ that commit has a unique tree ID.
+## Commit lifecycle
 
-One thing to note however, is that two unqiue tree IDs can result in the same FAB. If you were to edit a file that doesn't end up compiled into a FAB, such as a README file, then if committed, this change would result in commit with a unique tree ID that would generate a FAB that which is identical to a FAB generated from the preceding commit. In this case, Linc will still attempt to build this new commit and generate a `fab.zip` file. This file would subsequently be hashed and Linc would then detect this hash is a duplicate of an existing has and simply discard the file.
+Linc listens for code push events on your repository and will automatically attempt to generate a FAB from the head commit of a given code push.
 
-Because of the way Linc generates FABs, this can result in some seemingly strange behaviour. For example, merging a given branch into into your release branch may result in what appears to be the intanstaneous genertion of a FAB.
+The commit lifecycle consists of the following steps:
 
-## Continuous Inegration
+1. **BUILD** - Linc `git clones` your repository, installs any required dependencies ant then runs the `build:fab` script in your project's `package.json` in order to generate a [FAB](Core-Concepts#fabs-and-linc).
 
-Continuous Integration (CI) is the practice of integrating small, incremental code changes into a shared repository several times a day.
+2. **PREVIEW DEPLOYMENT** - Linc will always automatically provide preview deployments of the FAB generated during the **BUILD** step of a given commit.
 
-CI's main aim is to curtail integration problems that arise from infrequent integrating of large code changes.
+3. **TEST** - Having git cloned your project during the **BUILD** step, Linc executes the `test` script in your project's `package.json` to run any unit tests you may have. FABs that do not pass all provided tests will not be released - only FABs that pass all provided tests are candidates for release.
 
-## CI Automation:
+4. **RELEASE** - If you made a commit to your designated `release branch` and if Linc successfully generated a FAB that passes all provided tests, Linc will automatically release the FAB to any infrastructure defined in the deployment configuration section within your site's settings page. FABs generated from commits to branches other than your `release branch` are not released.
