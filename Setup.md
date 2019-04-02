@@ -154,11 +154,11 @@ Here, Linc bot's comment includes direct links to the preview deployment we just
 Merge the branch and jump over your Linc site overview:
 ![preview link - first commit](images/linc/post_merge.png)
 
-We can see `linc-setup-demo` has been successfully merged into `master` (our designated release branch), and now we now have an active release as well because commits to our release branch are automatically released. Our site doesn't have any release configuration yet so right now our FAB is only being released to a Linc trial domain like the following:
+We can see `linc-setup-demo` has been successfully merged into `master` (our designated release branch), and now we now have an active release as well because commits to our release branch are automatically released. Our site doesn't have any deployment configuration yet so right now our FAB is only being released to a Linc trial domain like the following:
 
 `<SITENAME>.linc-trial.sh`
 
-You may have noticed the new commit to `master` appeared to build, test and deploy instantly. Linc only generates a new FAB for a given commit if the folder structure and file contents of your project is meaningfully different at the time of the commit. Since our `linc-setup-demo` branch was up to date with the `master` branch when we merged it, the new head commit on the `master` branch necessarily has the same folder structure and file contents as the head commit on `linc-setup-demo`. Because Linc has already generated a FAB from the head commit on `linc-setup-demo`, Linc can simply reuse this FAB for the new head commit on `master`.
+To learn more about setting up deployment configuration, see the [Releasing](Releasing) page. 
 
 This section covered the basics of configuring a frontend repository to output FABs, creating a Linc Site from a configured repository, and the basic flow around generating and previewing FABs with Linc.
 
