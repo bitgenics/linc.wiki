@@ -1,6 +1,9 @@
-# Setup
+# Home
 
-[Configuring a repository](Setup#configuring-a-repository)
+- [What is Linc?](Home#what-is-linc)
+- [What are FABs?](Home#what-are-fabs)
+- [What does Linc do?](Home#what-does-linc-do)
+- [Start using Linc](Home#start-using-linc)
 
 [Creating a site](Setup#creating-a-site)
 
