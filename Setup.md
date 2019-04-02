@@ -6,7 +6,7 @@ This guide teaches you how to configure a repository to output FABs and the basi
 - Generating preview links
 - Linc + Github Pull Request flow
 
-_This guide assumes you already have a Linc account. If you do not have a Linc account, please visit the sign-up page in the Linc wiki._
+_This guide assumes you already have a Linc account. If you do not have a Linc account you can [create one here](https://app.linc.sh/login)._
 
 ## Table of contents
 
