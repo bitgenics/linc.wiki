@@ -1,6 +1,10 @@
 ### 🚧 docs under construction 🚧
 
-This guide teaches you the basics of using Linc, including configuring a frontend repository to output FABs, creating a Linc Site, utilising the Linc Pull Request flow, and generating preview deployments.
+This guide teaches you how to configure a repository to output FABs and the basics of using Linc, including:
+
+- Creating a Linc Site
+- Generating preview links
+- Linc + Github Pull Request flow
 
 _This guide assumes you already have a Linc account. If you do not have a Linc account, please visit the sign-up page in the Linc wiki._
 
@@ -99,9 +103,9 @@ Once you select a repository, you will be redirected to a partially pre-filled f
 
 ![create new Linc site - part 2](images/linc/new_site_2.png)
 Here, you can specify your repository's `release branch` as well as the file path to the repository's `package.json`.
-By default, Linc assumes the repository's `release branch` is `master` and that the `package.json` is located at the root of your project or `/`. Feel free to override these values to whatever you like.
+By default, Linc assumes the repository's `release branch` is `master` and that the `package.json` is located at the root of your project: `/package.json`. Feel free to override these values to whatever you like.
 
-Once you're done, go ahead and give your site a name. A site name can be the same as your repository or it can be completely different, it's up to you.
+Once you're done, go ahead and give your site a name. Site names are used in preview links, so it's advisable to pick something fairly short and memorable.
 
 Go ahead and click `save`. You will be redirected to the site overview page for your newly created site:
 
@@ -159,5 +163,3 @@ You may have noticed the new commit to `master` appeared to build, test and depl
 This section covered the basics of configuring a frontend repository to output FABs, creating a Linc Site from a configured repository, and the basic flow around generating and previewing FABs with Linc.
 
 In the next section we'll cover setting up and using [Environments](Environments).
-
-
