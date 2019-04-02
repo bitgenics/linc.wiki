@@ -14,7 +14,6 @@ _This guide assumes you already have a Linc account. If you do not have a Linc a
 - [Configuring a repository](#configuring-your-repository)
 - [Creating a site](#creating-a-site)
 - [Make a commit](#make-a-commit)
-- [Linc Pull Request flow](#linc-pull-request-flow)
 - [Merge commit into release branch](#merge-commit-into-release-branch)
 
 ## Prerequisites
@@ -158,7 +157,7 @@ We can see `linc-setup-demo` has been successfully merged into `master` (our des
 
 `<SITENAME>.linc-trial.sh`
 
-To learn more about setting up deployment configuration, see the [Releasing](Releasing) page. 
+To learn more about setting up deployment configuration, see the [Releasing](Releasing) page.
 
 This section covered the basics of configuring a frontend repository to output FABs, creating a Linc Site from a configured repository, and the basic flow around generating and previewing FABs with Linc.
 

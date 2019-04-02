@@ -10,7 +10,6 @@
 - [Configuring a repository](Setup#configuring-a-repository)
 - [Creating a site](Setup#creating-a-site)
 - [Make a commit](Setup#make-a-commit)
-- [Pull requests with Linc](Setup#linc-pull-request-flow)
 - [Merging into release branch](Setup#merge-commit-into-release-branch)
 
 # Environments
