@@ -152,7 +152,9 @@ This demonstrates that we can make as many new environments as we like and still
 
 ## Environments and Auto Deployments
 
-It's time to merge the `linc-environments-demo` branch. Let's open a pull request. Linc bot will automatically comment on the open pull request:
+It's time to merge the `linc-environments-demo` branch. Let's open a pull request. 
+
+Linc bot will automatically comment on the open pull request:
 
 ![image of Linc bot comment on Github PR with multiple environment links](images/github/pr_flow_multiple_environments.png)
 
