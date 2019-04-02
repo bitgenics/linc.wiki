@@ -35,7 +35,7 @@ Let's set some variables on our environment. Click the `Add settings` button. En
 
 ## Using Environments
 
-With our `STAGING` environment set up, let's modify our `how-to-linc` project to generate FABs that can use this environment. We're going to try and use the value of `BG_COLOR` from our `STAGING` environment to override the default background color of our app. 
+With our `STAGING` environment set up, let's modify our `how-to-linc` project to generate FABs that can use this environment. We're going to try and use the value of `BG_COLOR` from our `STAGING` environment to override the default background color of our app.
 
 Let's begin by creating a new file called `config.js` in the `src` directory with the following contents:
 
@@ -132,7 +132,7 @@ If we view the **[staging](https://how-to-linc-a9b8e2943-staging.linc-preview.sh
 
 ![image of staging preview link](images/previews/how-to-linc-staging.png)
 
-Hooray! It looks like our new FAB is using our `STAGING` environment variables. So long as our app keeps using the `BG_COLOR` variable from the `STAGING` environment, we can freely change the value of `BG_COLOR` on the environments page to whatever we like and our FAB will simply use whatever value it receives. 
+Hooray! It looks like our new FAB is using our `STAGING` environment variables. So long as our app keeps using the `BG_COLOR` variable from the `STAGING` environment, we can freely change the value of `BG_COLOR` on the environments page to whatever we like and our FAB will simply use whatever value it receives.
 
 Let's take this demo one step further and create a new environment called `DEVELOP`. We'll give the environment a `BG_COLOR` variable with the value of `SpringGreen`:
 
@@ -166,4 +166,4 @@ By default, Linc bot will include a deployment in it's pull request comment for 
 
 The next time you make a commit, Linc bot will not include a deployment for the unchecked environment.
 
-This guide covers the basics of setting up Linc environments. In the next section, we'll cover deployment configuration
+This guide covers the basics of setting up Linc environments. In the next section [Releasing](Releasing), we'll cover seting up deployment configuration to enable automatic releases of FABs.
