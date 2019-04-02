@@ -122,13 +122,19 @@ Here we have two different preview links of the same FAB: `production`, where on
 
 If we view the **[production](https://how-to-linc-a9b8e2943-production.linc-preview.sh/)** preview link, we can see that the app background is still `DarkMagenta`.
 
+[https://how-to-linc-a9b8e2943-**production**.linc-preview.sh/](https://how-to-linc-a9b8e2943-staging.linc-preview.sh/)
+
+![image of production preview link](images/previews/how-to-linc-production.png)
+
 If we view the **[staging](https://how-to-linc-a9b8e2943-staging.linc-preview.sh/)** preview link, we can see that the app background color has changed to `tomato`.
+
+[https://how-to-linc-a9b8e2943-**staging**.linc-preview.sh/](https://how-to-linc-a9b8e2943-staging.linc-preview.sh/)
+
+![image of staging preview link](images/previews/how-to-linc-staging.png)
 
 Hooray! It looks like our new FAB is using our `STAGING` environment variables. So long as our app keeps using the `BG_COLOR` variable from the `STAGING` environment, we can freely change the value of `BG_COLOR` on the environments page to whatever we like and our FAB will simply use whatever value it receives. 
 
-But what if we _really_ like `tomato` and we want the `STAGING` environment to always expose a `BG_COLOR` variable with a value of `tomato`? If that's the case, we can simply create a new environment that exposes a `BG_COLOR` variable with different value.
-
-Let's go ahead and create a new environment called `DEVELOP`. We'll give the environment a `BG_COLOR` variable with the value of `SpringGreen`:
+Let's take this demo one step further and create a new environment called `DEVELOP`. We'll give the environment a `BG_COLOR` variable with the value of `SpringGreen`:
 
 ![image of develop environment](images/linc/environments_5.png)
 
@@ -137,6 +143,12 @@ If we go back to the commit overview for our last commit on the `linc-environmen
 ![image of preview links with develop environment](images/linc/preview_links_2.png)
 
 If we view the **[develop](https://how-to-linc-a9b8e2943-develop.linc-preview.sh/)** preview link, we can see that the app background has now changed to `SpringGreen`.
+
+[https://how-to-linc-a9b8e2943-**develop**.linc-preview.sh/](https://how-to-linc-a9b8e2943-develop.linc-preview.sh/)
+
+![image of preview links with develop environment](images/previews/how-to-linc-develop.png)
+
+This demonstrates that we can make as many new environments as we like and still run them against any of our old FABs.
 
 ## Environments and Auto Deployments
 
