@@ -31,8 +31,6 @@ When you push changes to a Github repository configured to output a FAB, Linc au
 
 ## Start using Linc
 
-[Setup](Setup) - Configuring a repository to output FABs and generating preview links with Linc.
-
-[Environments](Environments) - Setting up environments so you can run any version of your code multiple backend environments.
-
-[Releasing](Releasing) - Setting up deployment configuration to automatically release to a given runtime environment.
+- [Setup](Setup) - Configuring a repository to output FABs and generating preview links with Linc.
+- [Environments](Environments) - Setting up environments so you can run any version of your code multiple backend environments.
+- [Releasing](Releasing) - Setting up deployment configuration to automatically release to a given runtime environment.
