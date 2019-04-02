@@ -15,7 +15,7 @@ Linc is a Continuous Delivery platform designed for frontend applications. Linc 
 
 ## Prerequisites
 
-- Repository that can output FABs
+- Repository that can output **FABs**
 
 ## What are FABs?
 
