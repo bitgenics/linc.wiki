@@ -29,7 +29,7 @@ Our example site `how-to-linc` doesn't have any environments just yet, so let's 
 
 ![image of environments page on Linc](images/linc/environments_2.png)
 
-Let's set some variables on our environment. Click the `Add settings button`. Enter a name of `BG_COLOR` and a value of `tomato` then hit the save button:
+Let's set some variables on our environment. Click the `Add settings`. Enter a name of `BG_COLOR` and a value of `tomato` then hit the save button:
 
 ![image of environment with one row of settings](images/linc/environments_3.png)
 
