@@ -43,8 +43,6 @@ Once you've created your stack, navigate to its' **Stack Details** page and expa
 
 Copy and paste both the **Access Key Id** and **Secret Access Key** into their respective fields in the empty Linc Lambda@Edge form you have open in another tab.
 
-[Secret access key field in Linc]()
-
 ## Copy remaining settings into Linc
 
 Return to the **Resources** section in your stack's **Stack Details** page, then fill in the remaining fields of the Linc Lambda@Edge config form as follows:
