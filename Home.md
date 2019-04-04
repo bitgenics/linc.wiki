@@ -1,13 +1,13 @@
 # Welcome to the Linc wiki!
 
+![screenshot of Linc](images/linc/site_overview_busy.png)
+
 ## Table of contents
 
 - [What is Linc?](#what-is-linc?)
 - [What are FABs?](#what-are-fabs?)
 - [What does Linc do?](#what-does-linc-do?)
 - [Start using Linc](#start-using-linc?)
-
-![screenshot of Linc](images/linc/site_overview_busy.png)
 
 ## What is Linc?
 
