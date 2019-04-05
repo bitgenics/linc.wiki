@@ -23,7 +23,7 @@ FABs, or _Frontend Application Bundles_ are a compile target for frontend applic
 
 FABs provide portability between various build toolchains like create-react-app, Gatsby and Next.js and runtime environments like AWS Lambda, CloudFlare Workers, NodeJS and more. FABs allow for decoupling of your code and your configuration. This allows you to run the same code against multple backends.
 
-See the [FAB docs](https://fab.dev/) for more info.
+See the <a href="https://fab.dev/" target="\_blank" rel="noopener noreferer">FAB docs</a> for more info.
 
 ## What does Linc do?
 

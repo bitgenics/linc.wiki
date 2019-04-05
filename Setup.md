@@ -6,7 +6,7 @@ This guide teaches you how to configure a repository to output FABs and the basi
 - Generating preview links
 - Linc + Github Pull Request flow
 
-_This guide assumes you already have a Linc account. If you do not have a Linc account you can [create one here](https://app.linc.sh/login)._
+This guide assumes you already have a Linc account. If you do not have a Linc account you can <a href="https://app.linc.sh/login" target="\_blank" rel="noopener noreferer">create one here</a>.
 
 ## Table of contents
 
@@ -24,7 +24,7 @@ To start using Linc, please ensure you have:
 
 ## Configuring a repository
 
-The first step to getting your repository working on Linc is to configure it to output a [FAB](https://fab.dev/) or Frontend Application Bundle.
+The first step to getting your repository working on Linc is to configure it to output a <a href="https://fab.dev/" target="\_blank" rel="noopener noreferer">FAB</a> or Frontend Application Bundle.
 
 To do this, let's begin by creating a simple demo app using `create-react-app`:
 
@@ -53,7 +53,7 @@ Next, add a couple of scripts to your `package.json`:
 
 _NOTE: Replace `dirname` with wherever your built files live (`build` for Create React App & friends, `public` for Gatsby, `dist` for some others)_
 
-We've added two scripts here, `fab:compile` which runs the `fab-static` builder, and `build:fab` that builds the project first. Most of the time, and especially when you're using a FAB-enabled platform like [linc.sh](https://linc.sh/), you'll mostly run `build:fab`, but having a separate `fab:compile` step can be handy as you set things up.
+We've added two scripts here, `fab:compile` which runs the `fab-static` builder, and `build:fab` that builds the project first. Most of the time, and especially when you're using a FAB-enabled platform like [Linc](https://app.linc.sh/), you'll mostly run `build:fab`, but having a separate `fab:compile` step can be handy as you set things up.
 
 You can test it out by running:
 
@@ -90,13 +90,13 @@ _Note: this process will add one file `fab.zip` and one directory `.fab` into yo
 
 ## Creating a site
 
-Now that your repository is correctly configured, jump over to the [_Create a Site_](https://app.linc.sh/new/site) page on Linc. Here you can create a new frontend project or _Site_ from your repository.
+Now that your repository is correctly configured, jump over to the <a href="https://app.linc.sh/new/site" target="\_blank" rel="noopener noreferer">_Create a site_</a> page on Linc. Here you can create a new frontend project or _Site_ from your repository.
 
 Select your repository from the list of available repositories:
 
 ![create new Linc site - part 1](images/linc/new_site_1.png)
 
-If you can't find your repository, you may need to [update your Linc Installation](https://github.com/apps/linc/installations/new) to include the missing repository.
+If you can't find your repository, you may need to <a href="https://github.com/apps/linc/installations/new" target="\_blank" rel="noopener noreferer">update your Linc Installation</a> to include the missing repository.
 
 Once you select a repository, you will be redirected to a partially pre-filled form:
 
