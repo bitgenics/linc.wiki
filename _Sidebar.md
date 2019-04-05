@@ -18,3 +18,7 @@
 - [Creating environments](Environments#creating-environments)
 - [Using environments](Environments#using-environments)
 - [Environments and Auto Deployments](Environments#environments-and-auto-deployments)
+
+# Releasing
+
+- [Lambda@Edge](Lambda)
