@@ -21,4 +21,4 @@
 
 # Releasing
 
-- [Lambda@Edge](Lambda)
+- [Lambda@Edge](Releasing#lambda@edge)
